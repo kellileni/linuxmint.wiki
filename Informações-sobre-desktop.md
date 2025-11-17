@@ -7,8 +7,8 @@ Novidades: Introduziu um Novo Instalador (feito em Flutter) e o App Center (nova
 
 Ambiente Gráfico: Utiliza o GNOME 46, oferecendo uma experiência de desktop moderna e refinada.
 
-Não tive muita dificuldade para a instalação basicamente so fazer o dowloud abrir nos arquivos instalar e confirmar ira pedir senha do seu linux para autorizar a instalação 
- 
+tendo dificuldade pois ubuntu criou senha propria n sei como mais 
+
  ## Manjaro Linux Desktop 25.10 (Rolling Release)
 O Manjaro é uma distribuição baseada no Arch Linux, projetada para ser amigável e acessível.
 
