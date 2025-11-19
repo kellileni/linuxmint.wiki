@@ -1,14 +1,3 @@
- ## Ubuntu Linux Desktop 24.04 (Noble Numbat)
-O Ubuntu 24.04 é uma distribuição de Suporte de Longo Prazo (LTS), o que garante estabilidade e 5 anos de atualizações de segurança (até 2029).
-
-Foco: Facilidade de uso e estabilidade, sendo muito popular para iniciantes e ambientes corporativos.
-
-Novidades: Introduziu um Novo Instalador (feito em Flutter) e o App Center (nova central de aplicativos) para gerenciar pacotes Snap e DEB.
-
-Ambiente Gráfico: Utiliza o GNOME 46, oferecendo uma experiência de desktop moderna e refinada.
-
-tendo dificuldade pois ubuntu criou senha propria n sei como mais 
-
  ## Manjaro Linux Desktop 25.10 (Rolling Release)
 O Manjaro é uma distribuição baseada no Arch Linux, projetada para ser amigável e acessível.
 
@@ -25,3 +14,14 @@ Não tive muita dificuldade na instalação do manjaro e na criação, e simples
    -google-chrome-stable
    
      <img width="1439" height="837" alt="Captura de tela 2025-11-17 170911" src="https://github.com/user-attachments/assets/bcdb4843-4500-45ad-a74d-76e005d1ccea" />
+
+ ## Ubuntu Linux Desktop 24.04 (Noble Numbat)
+O Ubuntu 24.04 é uma distribuição de Suporte de Longo Prazo (LTS), o que garante estabilidade e 5 anos de atualizações de segurança (até 2029).
+
+Foco: Facilidade de uso e estabilidade, sendo muito popular para iniciantes e ambientes corporativos.
+
+Novidades: Introduziu um Novo Instalador (feito em Flutter) e o App Center (nova central de aplicativos) para gerenciar pacotes Snap e DEB.
+
+Ambiente Gráfico: Utiliza o GNOME 46, oferecendo uma experiência de desktop moderna e refinada.
+
+tendo dificuldade pois ubuntu criou senha propria n sei como mais 
