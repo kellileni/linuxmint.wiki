@@ -19,8 +19,9 @@ Diferencial: Possui seus próprios repositórios que testam os pacotes do Arch a
 Variedade: É oferecido em várias edições com ambientes gráficos como XFCE, KDE e GNOME.
  
 Não tive muita dificuldade na instalação do manjaro e na criação, e simples configurar a configuração e bem pessoal a pesssoa personaliza e nas instalação dos aplicativos a duas formas instalar pelo navegador q ja vem no manjaro ou instalar pela terminal  
+  * exemplo para a instalação do Google Chrome
    -sudo pacman -S yay
    -yay -S google-chrome
    -google-chrome-stable
    
-   -
+     <img width="1439" height="837" alt="Captura de tela 2025-11-17 170911" src="https://github.com/user-attachments/assets/bcdb4843-4500-45ad-a74d-76e005d1ccea" />
